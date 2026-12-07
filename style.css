@@ -1,0 +1,441 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body{
+   background-color: rgb(241, 234, 227);
+}
+
+main {
+    background-color: rgb(246, 231, 213);
+    width: 80%;
+    height: auto;
+    margin: 0 auto;
+    border: 3px dashed rgb(174, 154, 132);
+    box-shadow: 0px 5px 10px rgb(130, 111, 93) ;
+}
+#barre_options{
+     background-color: rgb(151, 66, 66);
+    color: rgb(249, 245, 241);
+    width: 1339px;
+    padding: 4px;
+position: fixed;
+top: 0;
+    
+  
+}
+#barre_options a{
+margin-left: 85%;
+}
+
+#header_sticky{
+    text-align: center;
+ padding: 10px;
+ 
+ width: fit-content;
+ margin: 0 auto;
+}
+
+h1{
+    margin-top: 15px;
+    padding: 10px;
+    text-shadow: 0px 2px 2px rgb(168, 146, 126) ;
+   
+}
+
+header h3{
+    background-color: rgb(104, 78, 58) ;
+    color: rgb(249, 245, 241);
+    width: 100%;
+    padding: 3px;
+}
+
+
+
+header {
+    padding: 8px;
+    text-align: center;
+
+
+}
+
+menu {
+    background-color: rgb(218, 200, 179);
+    border: 2px dashed rgb(151, 66, 66);;
+    width: 60%;
+    margin: 0 auto;
+    border-radius: 5px;
+}
+
+nav {
+    
+    margin: 0 auto;
+    text-align: left;
+    
+}
+
+h2{
+    padding: 5px;
+    
+    
+    
+}
+
+.style_h2{
+    padding: 8px;
+    margin: 5px;
+    border-radius: 8px;
+    width: fit-content;
+    background-color: rgb(151, 66, 66);
+    margin-left: 40px;
+    border: 2px solid rgb(113, 67, 67);
+      position: sticky;
+  top: 40px;
+}
+#contexte_h2{
+       padding: 8px;
+    margin: 5px;
+    border-radius: 8px;
+    width: fit-content;
+    background-color: rgb(151, 66, 66);
+    margin-left: 40px;
+    border: 2px solid rgb(113, 67, 67);
+}
+ul{
+    padding: 10px;
+    margin: 10px;
+}
+a {
+    text-decoration: none;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+   
+}
+
+#liens_menu {
+    
+    width: 80%;
+    height: 180px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: space-evenly;
+    align-items: first baseline;
+    
+}
+
+menu {
+    display: flex;
+    flex-direction: row;
+}
+
+header img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    padding: 5px;
+}
+img{
+    border-radius: 5px;
+}
+h3{
+    margin: 10px;
+}
+
+#contexte{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    padding: 6px;
+}
+
+#contexte img{
+    
+    object-fit: cover;
+}
+
+#contexte_p{
+   
+    width: 45%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#contexte_img{
+    width: 30%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+
+#section_1998 img{
+    width: 60%;
+    object-fit: cover;
+}
+
+#section_1998{
+    background-color: rgb(247, 239, 229);
+    margin: 5px;
+    border-radius: 2%;
+    padding: 10px;
+    
+
+}
+
+#cont_1998_p_imgs{
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    
+}
+
+#cont_1998_p{
+
+display: flex;
+flex-direction: column;
+justify-content: space-around;
+margin-left: 13%;
+}
+.style_h3_p{
+   
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+  
+}
+
+ 
+
+#cont_1998_imgs{
+    height: 950px;
+    
+display: flex;
+flex-direction: column;
+flex-wrap: nowrap;
+justify-content: space-around;
+
+
+}
+
+#section_2004_2009{
+   
+    padding: 10px;
+    width: 70%;
+    
+}
+
+#section_2004_2009 img {
+    width: 90%;
+}
+
+#section_2004_2009 figure {
+    margin: 30px;
+}
+
+#cont_2004_p_imgs{
+       
+        width: 1200px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#cont_2004_imgs{
+    width: 300%;
+    padding: 15px;
+    margin: 10px auto;
+    margin-right: 30px;
+    display: flex;
+flex-direction: column;
+flex-wrap: nowrap;
+justify-content: space-around;
+}
+
+#cont_2004_p{
+  padding: 50px;
+    display: flex;
+flex-direction: column;
+justify-content: space-between;
+align-items: center;
+}
+
+#section_2004_2009 p{
+    margin-bottom: 70px;
+}
+
+#p_re4{
+    margin-bottom: 200px;
+}
+
+#section_2012_2013 h3{
+margin-bottom:8px;
+}
+
+#section_2012_2013{
+   background-color: rgb(247, 239, 229);
+    margin: 5px;
+    border-radius: 2%;
+margin: 10px;
+width: 99%;
+
+}
+
+#section_2012_2013 p{
+    margin-left: 50px;
+}
+
+#cont_2012_p{
+    margin: 5px;
+    margin-left: 20px;
+    padding: 5px;
+    width: 90%;
+    text-align: justify
+
+}
+
+#section_2012_2013 img{
+    
+width: 80% ;
+
+margin: 0 auto;
+
+
+
+}
+#capture_re6{
+    width: 400%;
+}
+
+#img_re6{
+    width: 400%;
+}
+
+#section_2012_2013 h3{
+margin-top: 30px;
+
+}
+
+
+
+
+
+#cont_2012_imgs{
+   padding: 20px; 
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#section_2017_2021{
+    
+    padding: 10px;
+height: 560px;
+margin-bottom: 70px;
+}
+
+#section_2017_2021 img {
+    width: 65%;
+   
+}
+
+#section_2017_2021 figure {
+    margin-bottom: 20px;
+   
+}
+
+#cont_2017_p_imgs{
+        
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+   
+}
+
+#cont_2017_imgs{
+    
+    height: 450px;
+    padding: 15px;
+    
+    display: flex;
+flex-direction: column;
+flex-wrap: nowrap;
+justify-content: space-between;
+}
+
+#cont_re7_p{
+    margin: 10%;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
+}
+
+#cont_re8_p{
+   margin: 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    
+}
+
+
+
+figcaption{
+    
+    font-weight: bold;
+    text-align: center;
+    
+
+}
+
+figure{
+    text-align: center;
+}
+p{
+    text-indent: 10px;
+ font-family: Arial, Helvetica, sans-serif;
+}
+
+footer{
+    background-color:rgb(104, 78, 58) ; 
+    margin: 10px auto;
+    text-align: center;
+    color: white;
+    padding: 30px;
+    border-radius: 5px;
+}
+
+
+   
+
+#footer_p{
+    margin: 10px auto;
+    width: 50%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+#footer_liens{
+    color: white;
+    text-decoration: underline;
+}
+
+#footer_sites{
+color: white;
+}
